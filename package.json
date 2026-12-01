@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "01": "tsc src/01/index.ts --outDir .dist/01"
+    "01": "node src/01/index.ts"
   },
   "keywords": [],
   "author": "",
@@ -17,8 +18,8 @@
     }
   },
   "packageManager": "pnpm@12.25.1",
-  "type": "module",
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   }
 }
