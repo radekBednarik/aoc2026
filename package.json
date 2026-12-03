@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "01": "node src/01/index.ts",
-    "02": "node src/02/index.ts"
+    "02": "node src/02/index.ts",
+    "03": "node src/03/index.ts"
   },
   "keywords": [],
   "author": "",
